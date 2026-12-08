@@ -4,9 +4,9 @@ header('Content-Type: application/json; charset=utf-8');
 $json = <<<'JSON'
 {
 	"launcher_version": 55,
-	"launcher_url": "{FILES_URL}/launcher_space.apk",
-	"launcher_path": "/storage/emulated/0/Android/data/ru.edgar.space/files/launcher_space.apk",
-	"launcher_name": "/launcher_space.apk",
+	"launcher_url": "{FILES_URL}/DonaldRP.apk",
+	"launcher_path": "/storage/emulated/0/Android/data/ru.edgar.space/files/DonaldRP.apk",
+	"launcher_name": "/DonaldRP.apk",
 	"isTest": true,
 	"test_api": true,
         "api": "{API_URL}/main.php?edgar=1829top09",
